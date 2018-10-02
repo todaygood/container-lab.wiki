@@ -1,14 +1,10 @@
 # deep into libcontainer source code
 
 ## all namespaces 
-pid 
-net 
-uts: hostname,domain name 
-ipc 
-mnt
-user
+pid, net ,uts( hostname,domain name ),ipc ,mnt,user
 
 6大namespace , 单独的XX 视图不影响host system.
+
 ## net namespace 
 
 ### lsns 
