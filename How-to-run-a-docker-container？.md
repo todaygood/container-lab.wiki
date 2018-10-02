@@ -21,3 +21,7 @@ Starting from Docker 1.3 you can use Docker exec to enter a Docker container. Ex
 There are differences between nsenter and docker exec; namely, nsenter doesn't enter the cgroups, and therefore evades resource limitations. The potential benefit of this would be debugging and external audit, but for remote access, docker exec is the current recommended approach.
 
 from https://github.com/jpetazzo/nsenter
+
+### unshare 
+run program with some namespaces unshared from parent.Unshares the indicated namespaces from the parent process and then executes the specified program.  The namespaces to be unshared are indicated via options.
+
