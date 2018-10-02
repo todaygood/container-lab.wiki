@@ -25,3 +25,13 @@ from https://github.com/jpetazzo/nsenter
 ### unshare 
 run program with some namespaces unshared from parent.Unshares the indicated namespaces from the parent process and then executes the specified program.  The namespaces to be unshared are indicated via options.
 
+### mount --make-share 
+sharing mount 
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/storage_administration_guide/sect-using_the_mount_command-mounting-bind#
+
+slave mount 
+
+
+
+
